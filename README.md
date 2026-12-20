@@ -1,3 +1,3 @@
 # Deadline-Dash
-A Smart Deadline Management and Tracker System
+A Smart Deadline Management and Tracker System\n
 COMING SOON.....
